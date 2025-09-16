@@ -1,0 +1,61 @@
+/* General */
+body {
+  color: rgb(30, 30, 30);
+}
+
+/* Navbar */
+nav ul li a {
+  color: rgb(0, 0, 0);
+}
+nav ul li a:hover {
+  color: rgb(0, 102, 204);
+}
+
+/* Help Cards */
+.help-card {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 320px;
+}
+.help-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.help-card .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1rem;
+}
+.help-card .overlay i {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+/* Top Footer */
+.top-footer {
+  background-color: rgb(220, 240, 255);
+}
+.top-footer h3 {
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+.top-footer a {
+  color: rgb(19, 19, 19);
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.top-footer a:hover {
+  color: rgb(8, 86, 189); 
+  transform: translateX(3px);
+}

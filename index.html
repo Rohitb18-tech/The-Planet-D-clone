@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Planet D</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="font-sans text-gray-900">
+
+
+<!-- Navbar -->
+<nav class="w-full bg-red-50 shadow-sm absolute top-0 left-0 z-50">
+  <div class="flex justify-between items-center py-6 px-4">
+    <!-- Logo aligned left -->
+    <div class="flex items-center">
+      <img src="./the-planet-d-logo-2021.png" alt="The Planet D Logo" class="h-12 w-auto" />
+    </div>
+
+    <!-- Navigation -->
+    <ul class="flex gap-6 items-center">
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Destinations</a></li>
+      <li><a href="#">Experiences</a></li>
+      <li><a href="#">Itineraries</a></li>
+      <li><a href="#">Nomadic Living</a></li>
+
+      <!-- Dropdown -->
+      <li class="relative group">
+        <button class="flex items-center gap-1">Travel Tips <span>▼</span></button>
+        <ul class="absolute hidden group-hover:block bg-white shadow-lg mt-2 w-48 z-50">
+          <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Best Travel Tips</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Travel Resources</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Budget Travel Tips</a></li>
+        </ul>
+      </li>
+
+      <!-- Search -->
+      <li>
+        <button class="text-gray-600 hover:text-blue-600 text-lg">
+          <i class="fas fa-search"></i>
+        </button>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="relative h-[90vh] flex items-center justify-end text-white bg-cover bg-center"
+  style="background-image: url('./The-Planet-D-Hero.jpg');">
+
+  <!-- Dark overlay so text is readable -->
+  <div class="absolute inset-0 bg-black opacity-40"></div>
+
+  <!-- Transparent Content Box -->
+  <div class="relative z-10 max-w-lg px-8 py-6 border-2 rounded-lg text-center mr-12"
+    style="border-color: rgb(255, 221, 51); background-color: rgba(0, 0, 0, 0.4);">
+
+    <h1 class="text-4xl md:text-5xl font-semibold tracking-wide">ADVENTURE IS FOR EVERYONE!</h1>
+    <p class="mt-4 text-xl md:text-2xl font-bold">
+      Where Do You Want To Start<br class="hidden md:block"> Your Next Adventure?
+    </p>
+
+    <!-- Search -->
+    <div class="mt-6 flex">
+      <input type="text" placeholder="Search theplanetd …"
+        class="px-4 py-3 w-80 text-black rounded-l-md border border-gray-300 bg-white" />
+      <button
+        class="bg-[rgb(0,51,102)] px-5 rounded-r-md text-white hover:bg-[rgb(0,40,80)] flex items-center justify-center cursor-pointer">
+        <i class="fas fa-search"></i>
+      </button>
+    </div>
+
+    <!-- Popular searches -->
+    <p class="mt-4 text-gray-200 text-base">
+      Popular Searches:
+      <span class="font-semibold text-white">Thailand</span>,
+      <span class="font-semibold text-white">Canada</span>,
+      <span class="font-semibold text-white">United States</span>
+    </p>
+  </div>
+
+  <!-- Down Arrow -->
+  <div class="absolute bottom-6 right-12 mr-55 z-10">
+    <a href="#latest-blog" class="text-white text-4xl animate-bounce">
+      <i class="fa-solid fa-circle-arrow-down"></i>
+    </a>
+  </div>
+</section>
+
+
+
+
+<!-- Featured Logos -->
+<section>
+  <img src="./Featured-Logos-Front-Page.webp" alt="Featured Logos" class="mx-auto">
+</section>
+
+
+    <!-- About -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-12">
+            <div class="flex-shrink-0">
+                <img src="./About-the-planet-d-front-page.webp" alt="Dave and Deb"
+                    class="w-132 h-96 object-cover rounded-full" />
+            </div>
+            <div class="text-center md:text-left">
+                <h2 class="text-3xl justify-center font-bold">ABOUT DAVE AND DEB</h2>
+                <p class="mt-4 text-lg">Thanks for stopping by. We’re Dave and Deb the founders of one of the top 10
+                    travel blogs in the world according to Forbes.</p>
+                <p class="mt-4 text-lg">12 years ago we left our jobs, sold everything we owned, and struck out on an
+                    adventure that not only changed our lives but inspired others to step out of their comfort zone and
+                    enrich their lives through travel.</p>
+                <div class="mt-10">
+                    <button class="bg-blue-900 text-white px-6 py-3 rounded-md">READ MORE ABOUT US HERE</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending -->
+    <section class="bg-gray-50 py-14">
+        <h2 class="text-center text-3xl font-bold mb-10">WHAT IS TRENDING R0IGHT NOW!</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 max-w-7xl mx-auto px-6">
+            <div><img src="./Most-Beautiful-Caribbean-Islands-800x600.avif"
+                    class="w-full h-48 object-cover rounded-md" />
+                <p class="mt-2 font-semibold text-blue-700 text-center">Most Beautiful Caribbean Islands To Visit In 2025 (Ranked &
+                    Explained)</p>
+            </div>
+            <div><img src="./Best-all-inclusive-resorts-in-bahamas-800x600.jpg"
+                    class="w-full h-48 object-cover rounded-md" />
+                <p class="mt-2 font-semibold text-blue-700 text-center">13 Best All-Inclusive Resorts In Bahamas In 2025</p>
+            </div>
+            <div><img src="./best-all-inclusive-resorts-in-cancun-Hotel-Zone-800x600.jpg"
+                    class="w-full h-48 object-cover rounded-md" />
+                <p class="mt-2 font-semibold text-blue-700 text-center">15 Best All-Inclusive Resorts In Cancun In 2024</p>
+            </div>
+            <div><img src="./best-adults-only-all-inclusive-resorts-mexico-800x600.jpg"
+                    class="w-full h-48 object-cover rounded-md" />
+                <p class="mt-2 font-semibold text-blue-700 text-center">22 Adults Only All Inclusive Resorts In Mexico</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How Can We Help -->
+    <section class="py-16 max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-10">HOW CAN WE HELP YOU TRAVEL MORE?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="help-card"><img src="./Destination-Guides-Alaska.jpg" />
+                <div class="overlay"><i class="fas fa-map-marked-alt"></i>
+                    <h3>DESTINATIONS</h3>
+                    <p>Explore Destinations around the world from 110 Countries on all 7 continents.</p>
+                </div>
+            </div>
+            <div class="help-card"><img src="./Travel-itineraries-front-page.jpg" />
+                <div class="overlay"><i class="fas fa-map"></i>
+                    <h3>ITINERARIES</h3>
+                    <p>Discover detailed itineraries from 3 days to 1 week for multiple destinations.</p>
+                </div>
+            </div>
+            <div class="help-card"><img src="./Travel-tips-front-page.jpg" />
+                <div class="overlay"><i class="fas fa-calendar-alt"></i>
+                    <h3>TRAVEL TIPS</h3>
+                    <p>Learn from the best. Travel tips gathered from our 10+ years of full-time travel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Blogs -->
+    <section id="latest-blog" class="max-w-7xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold text-center mb-10">LATEST BLOG POSTS</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div><img src="./Best-Things-to-do-in-Jasper-Canada-800x600.jpg"
+                    class="w-full h-60 object-cover rounded-md" />
+                <p class="mt-3 text-xl text-blue-700 font-semibold">17 Unforgettable Things To Do In Jasper (A Canadian’s Guide)</p>
+            </div>
+            <div><img src="./Where-to-stay-in-Vancouver-800x600.jpg" class="w-full h-60 object-cover rounded-md" />
+                <p class="mt-3 text-xl text-blue-700 font-semibold">How To Choose Where To Stay In Vancouver (A Former Resident’s
+                    Guide)</p>
+            </div>
+            <div><img src="./Best-things-to-do-Nova-Scotia-800x600.jpg" class="w-full h-60 object-cover rounded-md" />
+                <p class="mt-3 text-xl text-blue-700 font-semibold">27 Unforgettable Things To Do In Nova Scotia</p>
+            </div>
+        </div>
+        <div class="mt-10 text-center">
+            <button class="bg-blue-900 text-white px-6 py-3 rounded-md">READ MORE POSTS HERE</button>
+        </div>
+    </section>
+
+    <!-- Video -->
+    <section class="bg-gray-50 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- Title & Subtitle centered -->
+            <div class="text-center mb-10">
+                <h2 class="text-4xl font-bold mb-2">WATCH OUR LATEST TRAVEL VIDEO</h2>
+                <p class="text-2xl text-blue-800 font-semibold">NEW VIDEOS EACH WEEK!</p>
+            </div>
+
+            <!-- Two-column layout -->
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <!-- Left: Video/Thumbnail -->
+                <div class="md:w-1/2">
+                    <a href="https://www.youtube.com/watch?v=8MRfN3_JXXk" target="_blank" rel="noopener noreferrer">
+                        <img src="./Portugal-Bucket-List.avif" alt="Portugal Video"
+                            class="w-full rounded-md object-cover hover:opacity-80 transition" />
+                    </a>
+                </div>
+
+                <!-- Right: Text -->
+                <div class="md:w-1/2">
+                    <h3 class="text-4xl font-bold mb-4 text-blue-800 text-4xl">Watch Our YouTube Videos:</h3>
+                    <p class="mb-4 text-2xl text-gray-700">
+                        Read our whole experience here:
+                        <a href="#" class="text-blue-700 text-2xl font-semibold hover:outline-none">The Best Things to Do In
+                            Portugal</a>
+                    </p>
+                    <p class="mb-4 text-gray-700 text-2xl">
+                        <span class="text-blue-700 text-2xl font-bold">Subscribe to our channel</span> for more travel videos,
+                        and
+                        <a href="#" class="text-blue-700 text-2xl font-semibold hover:outline-none">watch the full video
+                            here</a>.
+                    </p>
+                    <div class="mt-6 justify-center">
+                        <button class="bg-blue-900 text-white px-6 py-3 cursor-pointer">READ MORE</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Top Footer -->
+    <footer class="py-16 top-footer">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+         <div>
+      <h3 class="font-bold text-xl mb-4 text-black">ABOUT US</h3>
+      <ul class="space-y-2">
+        <li><a href="#">About Dave and Deb</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Work With Us</a></li>
+        <li><a href="#">Press and Media</a></li>
+      </ul>
+    </div>
+            <div class="flex flex-col items-center text-center">
+                <h3 class="footer-heading">FOLLOW US ON SOCIAL</h3>
+                <div class="flex gap-6 text-2xl text-black justify-center mb-6">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+                <div class="mt-6 flex justify-center">
+                    <input type="text" placeholder="Search theplanetd …"
+                        class="px-4 py-3 w-40 text-black rounded-l-md border border-white bg-white">
+                    <button class="bg-blue-900 px-5 rounded-r-md text-white border border-white cursor-pointer">Search</button>
+                </div>
+            </div>
+            <div>
+                <h3 class="footer-heading">TRAVEL RESOURCES</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:underline text-blue-900">Best Travel Tips</a></li>
+                    <li><a href="#" class="hover:underline text-blue-900">How to Save Money for Travel</a></li>
+                    <li><a href="#" class="hover:underline text-blue-900">The Ultimate Travel Packing List</a></li>
+                    <li><a href="#" class="hover:underline text-blue-900">Travel Safety Tips</a></li>
+                    <li><a href="#" class="hover:underline text-blue-900">How to Travel on a Budget</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Footer -->
+    <footer class="bg-black text-white py-6">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-sm md:text-base">© 2025 THE PLANET D | ADVENTURE TRAVEL BLOG</p>
+            <div class="flex gap-6 text-sm md:text-base">
+                <a href="#">START HERE</a>
+                <a href="#">PRIVACY/DISCLOSURE POLICY</a>
+                <a href="#">TRAVEL BLOG</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
